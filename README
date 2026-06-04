@@ -1,7 +1,11 @@
 This is the README file for Ejacs, the JavaScript Interpreter for Emacs.
 
-Ejacs is distributed under the GNU General Public License; see the
-source file comment headers for more information.
+Ejacs is distributed under the Apache License, Version 2.0 (see the
+LICENSE file), with two exceptions: js-parse.el and js-exec.el are
+ports of Brendan Eich's Narcissus and are distributed under the
+Mozilla Public License, Version 2.0 (see LICENSE.MPL).  Each source
+file's comment header states its license.  See the NOTICE file for
+attributions.
 
 What is Ejacs?
 ==============

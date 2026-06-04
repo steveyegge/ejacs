@@ -1,0 +1,37 @@
+Ejacs — a JavaScript interpreter for Emacs
+Copyright 2008 Steve Yegge
+
+This product includes software developed by Steve Yegge.
+
+Licensing
+---------
+Except where noted below, the source files in this project are licensed
+under the Apache License, Version 2.0 (see the LICENSE file).
+
+The following files are ports of Mozilla's Narcissus and are licensed
+under the Mozilla Public License, Version 2.0 (see the LICENSE.MPL file):
+
+  - js-parse.el   (port of Narcissus' parser)
+  - js-exec.el    (port of Narcissus' jsexec.js)
+
+splay-tree.el is dedicated to the public domain by its author; it is
+adapted from Danny Sleator's public-domain Java implementation
+(http://www.link.cs.cmu.edu/link/ftp-site/splaying/SplayTree.java).
+
+Attributions
+------------
+Portions of this software are derived from, or borrow algorithms from,
+the following Mozilla projects, which at the time of porting (2007-2008)
+were available under the MPL 1.1 / GPL 2.0 / LGPL 2.1 tri-license (or, in
+Rhino's case, the MPL 1.1 / GPL 2.0 dual license):
+
+  - Narcissus, by Brendan Eich (parser and evaluator)
+  - Rhino and SpiderMonkey (runtime algorithms)
+
+History
+-------
+Ejacs was originally written by Steve Yegge in 2007-2008 and published in
+2008 at http://code.google.com/p/ejacs/ under the GNU General Public
+License, version 2 or later.  It was relicensed by the author in 2026 to
+the Apache License 2.0 (for his own code) and the Mozilla Public License
+2.0 (for the Narcissus-derived parser and evaluator).
